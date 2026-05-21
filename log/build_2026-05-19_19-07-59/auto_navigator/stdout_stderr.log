@@ -1,0 +1,15 @@
+running develop
+running egg_info
+writing auto_navigator.egg-info/PKG-INFO
+writing dependency_links to auto_navigator.egg-info/dependency_links.txt
+writing entry points to auto_navigator.egg-info/entry_points.txt
+writing requirements to auto_navigator.egg-info/requires.txt
+writing top-level names to auto_navigator.egg-info/top_level.txt
+reading manifest file 'auto_navigator.egg-info/SOURCES.txt'
+writing manifest file 'auto_navigator.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/milena/navigation/install/auto_navigator/lib/python3.12/site-packages/auto-navigator.egg-link (link to .)
+Installing run_batch_tests script to /home/milena/navigation/install/auto_navigator/lib/auto_navigator
+
+Installed /home/milena/navigation/build/auto_navigator
+running symlink_data

@@ -1,0 +1,260 @@
+[0.009s] Invoking command in '/home/milena/navigation/build/teb_msgs': CMAKE_PREFIX_PATH=/home/milena/navigation/install/costmap_converter_msgs:/home/milena/navigation/install/teb_local_planner:/home/milena/navigation/install/teb_msgs:/home/milena/navigation/install/costmap_converter:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/milena/navigation/install/auto_navigator:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/milena/navigation/install/costmap_converter_msgs/lib:/home/milena/navigation/install/teb_local_planner/lib:/home/milena/navigation/install/teb_msgs/lib:/home/milena/navigation/install/costmap_converter/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/milena/navigation/install/costmap_converter_msgs/lib/python3.12/site-packages:/home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages:/home/milena/navigation/install/auto_navigator/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake /home/milena/navigation/src/teb_local_planner/teb_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/milena/navigation/install/teb_msgs
+[0.052s] -- The C compiler identification is GNU 13.3.0
+[0.097s] -- The CXX compiler identification is GNU 13.3.0
+[0.111s] -- Detecting C compiler ABI info
+[0.188s] -- Detecting C compiler ABI info - done
+[0.195s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.195s] -- Detecting C compile features
+[0.195s] -- Detecting C compile features - done
+[0.203s] -- Detecting CXX compiler ABI info
+[0.288s] -- Detecting CXX compiler ABI info - done
+[0.296s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.296s] -- Detecting CXX compile features
+[0.297s] -- Detecting CXX compile features - done
+[0.301s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.434s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.492s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.549s] -- Found builtin_interfaces: 2.0.3 (/opt/ros/jazzy/share/builtin_interfaces/cmake)
+[0.597s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.614s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.633s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.655s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.672s] -- Found costmap_converter_msgs: 0.1.2 (/home/milena/navigation/install/costmap_converter_msgs/share/costmap_converter_msgs/cmake)
+[0.726s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.746s] -- Found rosidl_adapter: 4.6.6 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[1.262s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[1.949s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.353s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.363s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[2.582s] -- Found PythonExtra: /usr/bin/python3  
+[3.566s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[3.715s] -- Configuring done (3.7s)
+[3.787s] -- Generating done (0.1s)
+[3.805s] -- Build files have been written to: /home/milena/navigation/build/teb_msgs
+[3.840s] Invoked command in '/home/milena/navigation/build/teb_msgs' returned '0': CMAKE_PREFIX_PATH=/home/milena/navigation/install/costmap_converter_msgs:/home/milena/navigation/install/teb_local_planner:/home/milena/navigation/install/teb_msgs:/home/milena/navigation/install/costmap_converter:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/milena/navigation/install/auto_navigator:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/milena/navigation/install/costmap_converter_msgs/lib:/home/milena/navigation/install/teb_local_planner/lib:/home/milena/navigation/install/teb_msgs/lib:/home/milena/navigation/install/costmap_converter/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/milena/navigation/install/costmap_converter_msgs/lib/python3.12/site-packages:/home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages:/home/milena/navigation/install/auto_navigator/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake /home/milena/navigation/src/teb_local_planner/teb_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/milena/navigation/install/teb_msgs
+[3.844s] Invoking command in '/home/milena/navigation/build/teb_msgs': CMAKE_PREFIX_PATH=/home/milena/navigation/install/costmap_converter_msgs:/home/milena/navigation/install/teb_local_planner:/home/milena/navigation/install/teb_msgs:/home/milena/navigation/install/costmap_converter:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/milena/navigation/install/auto_navigator:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/milena/navigation/install/costmap_converter_msgs/lib:/home/milena/navigation/install/teb_local_planner/lib:/home/milena/navigation/install/teb_msgs/lib:/home/milena/navigation/install/costmap_converter/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/milena/navigation/install/costmap_converter_msgs/lib/python3.12/site-packages:/home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages:/home/milena/navigation/install/auto_navigator/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/milena/navigation/build/teb_msgs -- -j12 -l12
+[3.980s] [  1%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[3.982s] [  1%] Built target ament_cmake_python_symlink_teb_msgs
+[4.382s] running egg_info
+[4.383s] creating teb_msgs.egg-info
+[4.418s] writing teb_msgs.egg-info/PKG-INFO
+[4.419s] writing dependency_links to teb_msgs.egg-info/dependency_links.txt
+[4.419s] writing top-level names to teb_msgs.egg-info/top_level.txt
+[4.419s] writing manifest file 'teb_msgs.egg-info/SOURCES.txt'
+[4.533s] reading manifest file 'teb_msgs.egg-info/SOURCES.txt'
+[4.533s] writing manifest file 'teb_msgs.egg-info/SOURCES.txt'
+[4.556s] [  1%] Built target teb_msgs__rosidl_generator_type_description
+[4.595s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[4.622s] [  5%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[4.623s] [  5%] Built target ament_cmake_python_build_teb_msgs_egg
+[5.328s] [  5%] Built target teb_msgs__cpp
+[5.384s] [  7%] [32mBuilding C object CMakeFiles/teb_msgs__rosidl_generator_c.dir/rosidl_generator_c/teb_msgs/msg/detail/feedback_msg__functions.c.o[0m
+[5.387s] [  9%] [32mBuilding C object CMakeFiles/teb_msgs__rosidl_generator_c.dir/rosidl_generator_c/teb_msgs/msg/detail/trajectory_msg__type_support.c.o[0m
+[5.389s] [ 11%] [32mBuilding C object CMakeFiles/teb_msgs__rosidl_generator_c.dir/rosidl_generator_c/teb_msgs/msg/detail/feedback_msg__type_support.c.o[0m
+[5.390s] [ 18%] [32mBuilding C object CMakeFiles/teb_msgs__rosidl_generator_c.dir/rosidl_generator_c/teb_msgs/msg/detail/trajectory_point_msg__description.c.o[0m
+[5.390s] [ 12%] [32mBuilding C object CMakeFiles/teb_msgs__rosidl_generator_c.dir/rosidl_generator_c/teb_msgs/msg/detail/feedback_msg__description.c.o[0m
+[5.391s] [ 20%] [32mBuilding C object CMakeFiles/teb_msgs__rosidl_generator_c.dir/rosidl_generator_c/teb_msgs/msg/detail/trajectory_point_msg__functions.c.o[0m
+[5.392s] [ 14%] [32mBuilding C object CMakeFiles/teb_msgs__rosidl_generator_c.dir/rosidl_generator_c/teb_msgs/msg/detail/trajectory_msg__functions.c.o[0m
+[5.395s] [ 16%] [32mBuilding C object CMakeFiles/teb_msgs__rosidl_generator_c.dir/rosidl_generator_c/teb_msgs/msg/detail/trajectory_msg__description.c.o[0m
+[5.400s] [ 22%] [32mBuilding C object CMakeFiles/teb_msgs__rosidl_generator_c.dir/rosidl_generator_c/teb_msgs/msg/detail/trajectory_point_msg__type_support.c.o[0m
+[5.506s] [ 24%] [32m[1mLinking C shared library libteb_msgs__rosidl_generator_c.so[0m
+[5.568s] [ 24%] Built target teb_msgs__rosidl_generator_c
+[5.584s] [ 25%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[5.586s] [ 27%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[5.590s] [ 29%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[5.591s] [ 31%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[5.593s] [ 33%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[5.598s] [ 35%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[6.218s] [ 37%] [32mBuilding CXX object CMakeFiles/teb_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/teb_msgs/msg/feedback_msg__type_support.cpp.o[0m
+[6.218s] [ 38%] [32mBuilding CXX object CMakeFiles/teb_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/teb_msgs/msg/detail/dds_fastrtps/feedback_msg__type_support.cpp.o[0m
+[6.222s] [ 40%] [32mBuilding CXX object CMakeFiles/teb_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/teb_msgs/msg/detail/dds_fastrtps/trajectory_msg__type_support.cpp.o[0m
+[6.224s] [ 42%] [32mBuilding CXX object CMakeFiles/teb_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/teb_msgs/msg/trajectory_point_msg__type_support.cpp.o[0m
+[6.225s] [ 44%] [32mBuilding CXX object CMakeFiles/teb_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/teb_msgs/msg/trajectory_msg__type_support.cpp.o[0m
+[6.235s] [ 46%] [32mBuilding CXX object CMakeFiles/teb_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/teb_msgs/msg/feedback_msg__type_support.cpp.o[0m
+[6.239s] [ 48%] [32mBuilding CXX object CMakeFiles/teb_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/teb_msgs/msg/detail/dds_fastrtps/trajectory_point_msg__type_support.cpp.o[0m
+[6.242s] [ 50%] [32mBuilding CXX object CMakeFiles/teb_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/teb_msgs/msg/trajectory_msg__type_support.cpp.o[0m
+[6.243s] [ 51%] [32mBuilding CXX object CMakeFiles/teb_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/teb_msgs/msg/detail/feedback_msg__type_support.cpp.o[0m
+[6.248s] [ 53%] [32mBuilding CXX object CMakeFiles/teb_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/teb_msgs/msg/trajectory_point_msg__type_support.cpp.o[0m
+[6.372s] [ 55%] [32mBuilding CXX object CMakeFiles/teb_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/teb_msgs/msg/detail/trajectory_msg__type_support.cpp.o[0m
+[6.374s] [ 57%] [32mBuilding CXX object CMakeFiles/teb_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/teb_msgs/msg/detail/trajectory_point_msg__type_support.cpp.o[0m
+[6.388s] [ 59%] [32m[1mLinking CXX shared library libteb_msgs__rosidl_typesupport_c.so[0m
+[6.549s] [ 59%] Built target teb_msgs__rosidl_typesupport_c
+[6.627s] [ 61%] [32mBuilding CXX object CMakeFiles/teb_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/teb_msgs/msg/detail/feedback_msg__type_support_c.cpp.o[0m
+[6.632s] [ 62%] [32mBuilding CXX object CMakeFiles/teb_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/teb_msgs/msg/detail/trajectory_msg__type_support_c.cpp.o[0m
+[6.691s] [ 64%] [32mBuilding C object CMakeFiles/teb_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/teb_msgs/msg/detail/feedback_msg__type_support.c.o[0m
+[6.782s] [ 66%] [32mBuilding C object CMakeFiles/teb_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/teb_msgs/msg/detail/trajectory_msg__type_support.c.o[0m
+[6.929s] [ 68%] [32mBuilding C object CMakeFiles/teb_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/teb_msgs/msg/detail/trajectory_point_msg__type_support.c.o[0m
+[7.037s] [ 70%] [32mBuilding CXX object CMakeFiles/teb_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/teb_msgs/msg/detail/trajectory_point_msg__type_support_c.cpp.o[0m
+[7.055s] [ 72%] [32m[1mLinking C shared library libteb_msgs__rosidl_typesupport_introspection_c.so[0m
+[7.173s] [ 72%] Built target teb_msgs__rosidl_typesupport_introspection_c
+[7.214s] [ 74%] [32m[1mLinking CXX shared library libteb_msgs__rosidl_typesupport_cpp.so[0m
+[7.297s] [ 75%] [32m[1mLinking CXX shared library libteb_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[7.308s] [ 75%] Built target teb_msgs__rosidl_typesupport_cpp
+[7.320s] [ 77%] [32m[1mLinking CXX shared library libteb_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[7.491s] [ 77%] Built target teb_msgs__rosidl_typesupport_introspection_cpp
+[7.514s] [ 77%] Built target teb_msgs__rosidl_typesupport_fastrtps_cpp
+[7.752s] [ 79%] [32m[1mLinking CXX shared library libteb_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[7.808s] [ 79%] Built target teb_msgs__rosidl_typesupport_fastrtps_c
+[7.832s] [ 79%] Built target teb_msgs
+[7.857s] [ 81%] [34m[1mGenerating Python code for ROS interfaces[0m
+[8.348s] [ 81%] Built target teb_msgs__py
+[8.374s] [ 83%] [32mBuilding C object CMakeFiles/teb_msgs__rosidl_generator_py.dir/rosidl_generator_py/teb_msgs/msg/_feedback_msg_s.c.o[0m
+[8.375s] [ 87%] [32mBuilding C object CMakeFiles/teb_msgs__rosidl_generator_py.dir/rosidl_generator_py/teb_msgs/msg/_trajectory_point_msg_s.c.o[0m
+[8.375s] [ 87%] [32mBuilding C object CMakeFiles/teb_msgs__rosidl_generator_py.dir/rosidl_generator_py/teb_msgs/msg/_trajectory_msg_s.c.o[0m
+[8.541s] [ 88%] [32m[1mLinking C shared library libteb_msgs__rosidl_generator_py.so[0m
+[8.590s] [ 88%] Built target teb_msgs__rosidl_generator_py
+[8.619s] [ 94%] [32mBuilding C object CMakeFiles/teb_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/teb_msgs/_teb_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[8.619s] [ 94%] [32mBuilding C object CMakeFiles/teb_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/teb_msgs/_teb_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[8.619s] [ 94%] [32mBuilding C object CMakeFiles/teb_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/teb_msgs/_teb_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[8.765s] [ 96%] [32m[1mLinking C shared module rosidl_generator_py/teb_msgs/teb_msgs_s__rosidl_typesupport_c.so[0m
+[8.771s] [ 98%] [32m[1mLinking C shared module rosidl_generator_py/teb_msgs/teb_msgs_s__rosidl_typesupport_fastrtps_c.so[0m
+[8.776s] [100%] [32m[1mLinking C shared module rosidl_generator_py/teb_msgs/teb_msgs_s__rosidl_typesupport_introspection_c.so[0m
+[8.813s] [100%] Built target teb_msgs_s__rosidl_typesupport_c
+[8.815s] [100%] Built target teb_msgs_s__rosidl_typesupport_fastrtps_c
+[8.830s] [100%] Built target teb_msgs_s__rosidl_typesupport_introspection_c
+[8.851s] Invoked command in '/home/milena/navigation/build/teb_msgs' returned '0': CMAKE_PREFIX_PATH=/home/milena/navigation/install/costmap_converter_msgs:/home/milena/navigation/install/teb_local_planner:/home/milena/navigation/install/teb_msgs:/home/milena/navigation/install/costmap_converter:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/milena/navigation/install/auto_navigator:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/milena/navigation/install/costmap_converter_msgs/lib:/home/milena/navigation/install/teb_local_planner/lib:/home/milena/navigation/install/teb_msgs/lib:/home/milena/navigation/install/costmap_converter/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/milena/navigation/install/costmap_converter_msgs/lib/python3.12/site-packages:/home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages:/home/milena/navigation/install/auto_navigator/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/milena/navigation/build/teb_msgs -- -j12 -l12
+[8.853s] Invoking command in '/home/milena/navigation/build/teb_msgs': CMAKE_PREFIX_PATH=/home/milena/navigation/install/costmap_converter_msgs:/home/milena/navigation/install/teb_local_planner:/home/milena/navigation/install/teb_msgs:/home/milena/navigation/install/costmap_converter:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/milena/navigation/install/auto_navigator:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/milena/navigation/install/costmap_converter_msgs/lib:/home/milena/navigation/install/teb_local_planner/lib:/home/milena/navigation/install/teb_msgs/lib:/home/milena/navigation/install/costmap_converter/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/milena/navigation/install/costmap_converter_msgs/lib/python3.12/site-packages:/home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages:/home/milena/navigation/install/auto_navigator/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --install /home/milena/navigation/build/teb_msgs
+[8.866s] -- Install configuration: ""
+[8.866s] -- Execute custom install script
+[8.867s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/ament_index/resource_index/rosidl_interfaces/teb_msgs
+[8.885s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/msg/FeedbackMsg.json
+[8.900s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/msg/TrajectoryMsg.json
+[8.916s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/msg/TrajectoryPointMsg.json
+[8.933s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/feedback_msg__functions.h
+[8.948s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/feedback_msg__struct.h
+[8.963s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/feedback_msg__type_support.h
+[8.979s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/trajectory_msg__functions.h
+[8.994s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/trajectory_msg__struct.h
+[9.009s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/trajectory_msg__type_support.h
+[9.024s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/trajectory_point_msg__functions.h
+[9.040s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/trajectory_point_msg__struct.h
+[9.055s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/trajectory_point_msg__type_support.h
+[9.070s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/feedback_msg.h
+[9.087s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/rosidl_generator_c__visibility_control.h
+[9.103s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/trajectory_msg.h
+[9.119s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/trajectory_point_msg.h
+[9.136s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/environment/library_path.sh
+[9.152s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/environment/library_path.dsv
+[9.167s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/feedback_msg__rosidl_typesupport_fastrtps_c.h
+[9.184s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/trajectory_msg__rosidl_typesupport_fastrtps_c.h
+[9.199s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/trajectory_point_msg__rosidl_typesupport_fastrtps_c.h
+[9.214s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[9.229s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/feedback_msg__builder.hpp
+[9.244s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/feedback_msg__struct.hpp
+[9.258s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/feedback_msg__traits.hpp
+[9.273s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/feedback_msg__type_support.hpp
+[9.289s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/trajectory_msg__builder.hpp
+[9.305s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/trajectory_msg__struct.hpp
+[9.320s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/trajectory_msg__traits.hpp
+[9.335s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/trajectory_msg__type_support.hpp
+[9.350s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/trajectory_point_msg__builder.hpp
+[9.365s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/trajectory_point_msg__struct.hpp
+[9.381s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/trajectory_point_msg__traits.hpp
+[9.397s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/trajectory_point_msg__type_support.hpp
+[9.410s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/feedback_msg.hpp
+[9.423s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[9.437s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/trajectory_msg.hpp
+[9.452s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/trajectory_point_msg.hpp
+[9.468s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/feedback_msg__rosidl_typesupport_fastrtps_cpp.hpp
+[9.485s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/trajectory_msg__rosidl_typesupport_fastrtps_cpp.hpp
+[9.501s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/trajectory_point_msg__rosidl_typesupport_fastrtps_cpp.hpp
+[9.516s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[9.530s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/feedback_msg__rosidl_typesupport_introspection_c.h
+[9.544s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/trajectory_msg__rosidl_typesupport_introspection_c.h
+[9.558s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/trajectory_point_msg__rosidl_typesupport_introspection_c.h
+[9.573s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[9.590s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/feedback_msg__rosidl_typesupport_introspection_cpp.hpp
+[9.605s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/trajectory_msg__rosidl_typesupport_introspection_cpp.hpp
+[9.620s] -- Symlinking: /home/milena/navigation/install/teb_msgs/include/teb_msgs/teb_msgs/msg/detail/trajectory_point_msg__rosidl_typesupport_introspection_cpp.hpp
+[9.635s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/environment/pythonpath.sh
+[9.651s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/environment/pythonpath.dsv
+[9.667s] -- Symlinking: /home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages/teb_msgs-0.0.1-py3.12.egg-info/PKG-INFO
+[9.684s] -- Symlinking: /home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages/teb_msgs-0.0.1-py3.12.egg-info/SOURCES.txt
+[9.699s] -- Symlinking: /home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages/teb_msgs-0.0.1-py3.12.egg-info/dependency_links.txt
+[9.715s] -- Symlinking: /home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages/teb_msgs-0.0.1-py3.12.egg-info/top_level.txt
+[9.731s] -- Symlinking: /home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages/teb_msgs/__init__.py
+[9.746s] -- Symlinking: /home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages/teb_msgs/_teb_msgs_s.ep.rosidl_typesupport_c.c
+[9.761s] -- Symlinking: /home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages/teb_msgs/_teb_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[9.776s] -- Symlinking: /home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages/teb_msgs/_teb_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[9.792s] -- Symlinking: /home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages/teb_msgs/msg/__init__.py
+[9.808s] -- Symlinking: /home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages/teb_msgs/msg/_feedback_msg.py
+[9.823s] -- Symlinking: /home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages/teb_msgs/msg/_feedback_msg_s.c
+[9.838s] -- Symlinking: /home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages/teb_msgs/msg/_trajectory_msg.py
+[9.853s] -- Symlinking: /home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages/teb_msgs/msg/_trajectory_msg_s.c
+[9.868s] -- Symlinking: /home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages/teb_msgs/msg/_trajectory_point_msg.py
+[9.886s] -- Symlinking: /home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages/teb_msgs/msg/_trajectory_point_msg_s.c
+[9.902s] -- Symlinking: /home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages/teb_msgs/teb_msgs_s__rosidl_typesupport_c.so
+[9.917s] -- Symlinking: /home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages/teb_msgs/teb_msgs_s__rosidl_typesupport_fastrtps_c.so
+[9.932s] -- Symlinking: /home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages/teb_msgs/teb_msgs_s__rosidl_typesupport_introspection_c.so
+[9.947s] -- Up-to-date symlink: /home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages/teb_msgs/teb_msgs_s__rosidl_typesupport_fastrtps_c.so
+[9.947s] -- Up-to-date symlink: /home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages/teb_msgs/teb_msgs_s__rosidl_typesupport_introspection_c.so
+[9.948s] -- Up-to-date symlink: /home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages/teb_msgs/teb_msgs_s__rosidl_typesupport_c.so
+[9.948s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/msg/FeedbackMsg.idl
+[9.964s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/msg/TrajectoryMsg.idl
+[9.979s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/msg/TrajectoryPointMsg.idl
+[9.995s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/msg/FeedbackMsg.msg
+[10.011s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/msg/TrajectoryMsg.msg
+[10.026s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/msg/TrajectoryPointMsg.msg
+[10.041s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/ament_index/resource_index/package_run_dependencies/teb_msgs
+[10.056s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/ament_index/resource_index/parent_prefix_path/teb_msgs
+[10.071s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/environment/ament_prefix_path.sh
+[10.088s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/environment/ament_prefix_path.dsv
+[10.104s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/environment/path.sh
+[10.119s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/environment/path.dsv
+[10.135s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/local_setup.bash
+[10.150s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/local_setup.sh
+[10.165s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/local_setup.zsh
+[10.182s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/local_setup.dsv
+[10.198s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/package.dsv
+[10.214s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/ament_index/resource_index/packages/teb_msgs
+[10.230s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/cmake/rosidl_cmake-extras.cmake
+[10.246s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[10.263s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[10.278s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[10.295s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[10.311s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[10.326s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[10.341s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/cmake/teb_msgsConfig.cmake
+[10.357s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/cmake/teb_msgsConfig-version.cmake
+[10.373s] -- Symlinking: /home/milena/navigation/install/teb_msgs/share/teb_msgs/package.xml
+[10.391s] -- Installing: /home/milena/navigation/install/teb_msgs/lib/libteb_msgs__rosidl_generator_c.so
+[10.391s] -- Set non-toolchain portion of runtime path of "/home/milena/navigation/install/teb_msgs/lib/libteb_msgs__rosidl_generator_c.so" to ""
+[10.391s] -- Installing: /home/milena/navigation/install/teb_msgs/lib/libteb_msgs__rosidl_typesupport_fastrtps_c.so
+[10.392s] -- Set non-toolchain portion of runtime path of "/home/milena/navigation/install/teb_msgs/lib/libteb_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[10.392s] -- Installing: /home/milena/navigation/install/teb_msgs/lib/libteb_msgs__rosidl_typesupport_fastrtps_cpp.so
+[10.392s] -- Set non-toolchain portion of runtime path of "/home/milena/navigation/install/teb_msgs/lib/libteb_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[10.392s] -- Installing: /home/milena/navigation/install/teb_msgs/lib/libteb_msgs__rosidl_typesupport_introspection_c.so
+[10.393s] -- Set non-toolchain portion of runtime path of "/home/milena/navigation/install/teb_msgs/lib/libteb_msgs__rosidl_typesupport_introspection_c.so" to ""
+[10.393s] -- Installing: /home/milena/navigation/install/teb_msgs/lib/libteb_msgs__rosidl_typesupport_c.so
+[10.393s] -- Set non-toolchain portion of runtime path of "/home/milena/navigation/install/teb_msgs/lib/libteb_msgs__rosidl_typesupport_c.so" to ""
+[10.393s] -- Installing: /home/milena/navigation/install/teb_msgs/lib/libteb_msgs__rosidl_typesupport_introspection_cpp.so
+[10.394s] -- Set non-toolchain portion of runtime path of "/home/milena/navigation/install/teb_msgs/lib/libteb_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[10.394s] -- Installing: /home/milena/navigation/install/teb_msgs/lib/libteb_msgs__rosidl_typesupport_cpp.so
+[10.394s] -- Set non-toolchain portion of runtime path of "/home/milena/navigation/install/teb_msgs/lib/libteb_msgs__rosidl_typesupport_cpp.so" to ""
+[10.449s] Listing '/home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages/teb_msgs'...
+[10.449s] Compiling '/home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages/teb_msgs/__init__.py'...
+[10.449s] Listing '/home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages/teb_msgs/msg'...
+[10.449s] Compiling '/home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages/teb_msgs/msg/__init__.py'...
+[10.450s] Compiling '/home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages/teb_msgs/msg/_feedback_msg.py'...
+[10.450s] Compiling '/home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages/teb_msgs/msg/_trajectory_msg.py'...
+[10.450s] Compiling '/home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages/teb_msgs/msg/_trajectory_point_msg.py'...
+[10.458s] -- Installing: /home/milena/navigation/install/teb_msgs/lib/libteb_msgs__rosidl_generator_py.so
+[10.458s] -- Set non-toolchain portion of runtime path of "/home/milena/navigation/install/teb_msgs/lib/libteb_msgs__rosidl_generator_py.so" to ""
+[10.459s] -- Installing: /home/milena/navigation/install/teb_msgs/share/teb_msgs/cmake/export_teb_msgs__rosidl_generator_cExport.cmake
+[10.459s] -- Installing: /home/milena/navigation/install/teb_msgs/share/teb_msgs/cmake/export_teb_msgs__rosidl_generator_cExport-noconfig.cmake
+[10.459s] -- Installing: /home/milena/navigation/install/teb_msgs/share/teb_msgs/cmake/export_teb_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[10.459s] -- Installing: /home/milena/navigation/install/teb_msgs/share/teb_msgs/cmake/export_teb_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[10.459s] -- Installing: /home/milena/navigation/install/teb_msgs/share/teb_msgs/cmake/export_teb_msgs__rosidl_generator_cppExport.cmake
+[10.460s] -- Installing: /home/milena/navigation/install/teb_msgs/share/teb_msgs/cmake/export_teb_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[10.460s] -- Installing: /home/milena/navigation/install/teb_msgs/share/teb_msgs/cmake/export_teb_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[10.460s] -- Installing: /home/milena/navigation/install/teb_msgs/share/teb_msgs/cmake/teb_msgs__rosidl_typesupport_introspection_cExport.cmake
+[10.460s] -- Installing: /home/milena/navigation/install/teb_msgs/share/teb_msgs/cmake/teb_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[10.460s] -- Installing: /home/milena/navigation/install/teb_msgs/share/teb_msgs/cmake/teb_msgs__rosidl_typesupport_cExport.cmake
+[10.461s] -- Installing: /home/milena/navigation/install/teb_msgs/share/teb_msgs/cmake/teb_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[10.461s] -- Installing: /home/milena/navigation/install/teb_msgs/share/teb_msgs/cmake/teb_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[10.461s] -- Installing: /home/milena/navigation/install/teb_msgs/share/teb_msgs/cmake/teb_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[10.461s] -- Installing: /home/milena/navigation/install/teb_msgs/share/teb_msgs/cmake/teb_msgs__rosidl_typesupport_cppExport.cmake
+[10.461s] -- Installing: /home/milena/navigation/install/teb_msgs/share/teb_msgs/cmake/teb_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[10.462s] -- Installing: /home/milena/navigation/install/teb_msgs/share/teb_msgs/cmake/export_teb_msgs__rosidl_generator_pyExport.cmake
+[10.462s] -- Installing: /home/milena/navigation/install/teb_msgs/share/teb_msgs/cmake/export_teb_msgs__rosidl_generator_pyExport-noconfig.cmake
+[10.466s] Invoked command in '/home/milena/navigation/build/teb_msgs' returned '0': CMAKE_PREFIX_PATH=/home/milena/navigation/install/costmap_converter_msgs:/home/milena/navigation/install/teb_local_planner:/home/milena/navigation/install/teb_msgs:/home/milena/navigation/install/costmap_converter:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/milena/navigation/install/auto_navigator:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/milena/navigation/install/costmap_converter_msgs/lib:/home/milena/navigation/install/teb_local_planner/lib:/home/milena/navigation/install/teb_msgs/lib:/home/milena/navigation/install/costmap_converter/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/milena/navigation/install/costmap_converter_msgs/lib/python3.12/site-packages:/home/milena/navigation/install/teb_msgs/lib/python3.12/site-packages:/home/milena/navigation/install/auto_navigator/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --install /home/milena/navigation/build/teb_msgs

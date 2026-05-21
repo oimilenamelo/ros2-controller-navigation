@@ -1,0 +1,2 @@
+[console_scripts]
+run_batch_tests = auto_navigator.run_batch_tests:main

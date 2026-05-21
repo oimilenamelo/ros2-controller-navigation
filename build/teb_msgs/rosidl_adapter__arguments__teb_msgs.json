@@ -1,0 +1,8 @@
+{
+  "package_name": "teb_msgs",
+  "non_idl_tuples": [
+    "/home/milena/navigation/src/teb_local_planner/teb_msgs:msg/FeedbackMsg.msg",
+    "/home/milena/navigation/src/teb_local_planner/teb_msgs:msg/TrajectoryMsg.msg",
+    "/home/milena/navigation/src/teb_local_planner/teb_msgs:msg/TrajectoryPointMsg.msg"
+  ]
+}

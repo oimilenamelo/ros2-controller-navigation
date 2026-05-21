@@ -1,0 +1,15 @@
+{
+  "package_name": "teb_msgs",
+  "output_dir": "/home/milena/navigation/build/teb_msgs/rosidl_generator_type_description/teb_msgs",
+  "idl_tuples": [
+    "/home/milena/navigation/build/teb_msgs/rosidl_adapter/teb_msgs:msg/FeedbackMsg.idl",
+    "/home/milena/navigation/build/teb_msgs/rosidl_adapter/teb_msgs:msg/TrajectoryMsg.idl",
+    "/home/milena/navigation/build/teb_msgs/rosidl_adapter/teb_msgs:msg/TrajectoryPointMsg.idl"
+  ],
+  "include_paths": [
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces",
+    "costmap_converter_msgs:/home/milena/navigation/install/costmap_converter_msgs/share/costmap_converter_msgs",
+    "geometry_msgs:/opt/ros/jazzy/share/geometry_msgs",
+    "std_msgs:/opt/ros/jazzy/share/std_msgs"
+  ]
+}

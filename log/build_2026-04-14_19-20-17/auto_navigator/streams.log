@@ -1,0 +1,17 @@
+[0.750s] Invoking command in '/home/milena/navigation/build/auto_navigator': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/milena/navigation/build/auto_navigator/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/milena/navigation/install/auto_navigator/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/milena/navigation/build/auto_navigator/build --no-deps symlink_data
+[1.034s] running develop
+[1.221s] running egg_info
+[1.239s] writing auto_navigator.egg-info/PKG-INFO
+[1.239s] writing dependency_links to auto_navigator.egg-info/dependency_links.txt
+[1.239s] writing entry points to auto_navigator.egg-info/entry_points.txt
+[1.239s] writing requirements to auto_navigator.egg-info/requires.txt
+[1.239s] writing top-level names to auto_navigator.egg-info/top_level.txt
+[1.275s] reading manifest file 'auto_navigator.egg-info/SOURCES.txt'
+[1.275s] writing manifest file 'auto_navigator.egg-info/SOURCES.txt'
+[1.293s] running build_ext
+[1.294s] Creating /home/milena/navigation/install/auto_navigator/lib/python3.12/site-packages/auto-navigator.egg-link (link to .)
+[1.294s] Installing run_batch_tests script to /home/milena/navigation/install/auto_navigator/lib/auto_navigator
+[1.294s] 
+[1.294s] Installed /home/milena/navigation/build/auto_navigator
+[1.294s] running symlink_data
+[1.324s] Invoked command in '/home/milena/navigation/build/auto_navigator' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/milena/navigation/build/auto_navigator/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/milena/navigation/install/auto_navigator/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/milena/navigation/build/auto_navigator/build --no-deps symlink_data
